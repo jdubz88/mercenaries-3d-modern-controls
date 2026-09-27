@@ -1,0 +1,74 @@
+[
+  {
+    "name": "type_c_context_action_mask",
+    "file_offset": 3787872,
+    "original_hex": "00f020e3",
+    "branch_symbol": "modern_context_action",
+    "condition": "al",
+    "link": false
+  },
+  {
+    "name": "type_c_disable_face_rotation_x",
+    "file_offset": 4014656,
+    "original_hex": "8c2091e5",
+    "replacement_hex": "0020a0e3"
+  },
+  {
+    "name": "type_c_disable_face_rotation_y",
+    "file_offset": 4014716,
+    "original_hex": "8c1091e5",
+    "replacement_hex": "0010a0e3"
+  },
+  {
+    "name": "type_c_disable_face_aim_x",
+    "file_offset": 4014960,
+    "original_hex": "8c2091e5",
+    "replacement_hex": "0020a0e3"
+  },
+  {
+    "name": "type_c_disable_face_aim_y",
+    "file_offset": 4015020,
+    "original_hex": "8c1091e5",
+    "replacement_hex": "0010a0e3"
+  },
+  {
+    "name": "type_c_quick_turn_pressed",
+    "file_offset": 6261108,
+    "original_hex": "94009105",
+    "branch_symbol": "modern_quick_turn",
+    "condition": "eq",
+    "link": false
+  },
+  {
+    "name": "type_c_action_pressed",
+    "file_offset": 6261496,
+    "original_hex": "94009105",
+    "branch_symbol": "modern_action_pressed",
+    "condition": "eq",
+    "link": false
+  },
+  {
+    "name": "type_c_action_held",
+    "file_offset": 6265640,
+    "original_hex": "8c009105",
+    "branch_symbol": "modern_action_held",
+    "condition": "eq",
+    "link": false
+  },
+  {
+    "name": "type_c_reload_pressed_when_no_touch_request",
+    "file_offset": 6265876,
+    "original_hex": "94009105",
+    "branch_symbol": "modern_reload",
+    "condition": "eq",
+    "link": false
+  },
+  {
+    "name": "type_c_heal_pressed",
+    "file_offset": 6265968,
+    "original_hex": "0800000a",
+    "branch_symbol": "modern_heal",
+    "condition": "eq",
+    "link": false
+  }
+]

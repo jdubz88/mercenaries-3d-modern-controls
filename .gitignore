@@ -1,0 +1,52 @@
+# Your own game files and everything built from them stay local. Never commit these.
+# private/ holds your decompressed code.bin (private/usa-rev1/code.bin), files from
+# your own RomFS (private/romfs/...) and all build outputs (private/build/...).
+private/
+profiles/
+research/
+
+# Game images, saves and dumps
+*.3ds
+*.cci
+*.cxi
+*.cia
+*.3dz
+*.ncch
+*.ncch0
+*.app
+*.rom
+*.sav
+*.state
+*.dmp
+*.dump
+*.bin
+*.elf
+*.axf
+
+# Game-derived builds and assets (IPS/BPS/zip go to GitHub Releases, not the repo)
+*.gmd
+*.ips
+*.bps
+*.gui
+*.sdl
+*.arc
+*.tex
+*.mod
+*.mrl
+*.bch
+*.mca
+*.zip
+*.7z
+*.rar
+
+# Local tooling and OS files
+*.log
+*.command
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.claude/
+.superpowers/

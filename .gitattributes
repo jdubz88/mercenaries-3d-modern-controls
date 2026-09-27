@@ -1,0 +1,4 @@
+# Keep checkouts byte-identical on every OS: build_release.py copies docs/INSTALL.md
+# into the release zip byte for byte, so CRLF conversion would change the zip hash.
+* text=auto eol=lf
+*.png binary

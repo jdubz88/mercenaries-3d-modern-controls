@@ -1,0 +1,569 @@
+{
+  "definitions": {
+    "resume_site": 5063652,
+    "get_service_handle": 8426772,
+    "native_reload_result": 7314468,
+    "native_context_resume": 4836452,
+    "native_context_pop": 4836468,
+    "native_config_write": 4819024,
+    "native_config_read": 4817888,
+    "native_label_set": 5055068,
+    "native_axis_normalize": 3316376
+  },
+  "sites": [
+    {
+      "name": "modern analog and movement hook",
+      "file_offset": 4015072,
+      "original_hex": "060a94ed",
+      "branch_symbol": "_start",
+      "condition": "al",
+      "link": false
+    },
+    {
+      "name": "IR owned state zeroing endpoint",
+      "file_offset": 72,
+      "original_hex": "f4d99200",
+      "replacement_hex": "40da9200"
+    },
+    {
+      "name": "suppress Modern face look X only",
+      "file_offset": 4014656,
+      "original_hex": "8c2091e5",
+      "branch_symbol": "modern_direction_r2",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "suppress Modern face look X only",
+      "file_offset": 4014960,
+      "original_hex": "8c2091e5",
+      "branch_symbol": "modern_direction_r2",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "suppress Modern face look Y only",
+      "file_offset": 4014716,
+      "original_hex": "8c1091e5",
+      "branch_symbol": "modern_direction_r1",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "suppress Modern face look Y only",
+      "file_offset": 4015020,
+      "original_hex": "8c1091e5",
+      "branch_symbol": "modern_direction_r1",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "query raw scheme for isolated Modern action",
+      "file_offset": 6261076,
+      "original_hex": "0500d0e5",
+      "replacement_hex": "0700d0e5"
+    },
+    {
+      "name": "query raw scheme for isolated Modern action",
+      "file_offset": 6261464,
+      "original_hex": "0500d0e5",
+      "replacement_hex": "0700d0e5"
+    },
+    {
+      "name": "query raw scheme for isolated Modern action",
+      "file_offset": 6265608,
+      "original_hex": "0500d0e5",
+      "replacement_hex": "0700d0e5"
+    },
+    {
+      "name": "query raw scheme for isolated Modern action",
+      "file_offset": 6265948,
+      "original_hex": "0500d0e5",
+      "replacement_hex": "0700d0e5"
+    },
+    {
+      "name": "reload query raw scheme",
+      "file_offset": 6265740,
+      "original_hex": "0520d2e5",
+      "replacement_hex": "0720d2e5"
+    },
+    {
+      "name": "Modern-only action dispatch",
+      "file_offset": 6261128,
+      "original_hex": "0600001a",
+      "branch_symbol": "modern_quick_turn",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "Modern-only action dispatch",
+      "file_offset": 6261516,
+      "original_hex": "0200001a",
+      "branch_symbol": "modern_action_pressed",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "Modern-only action dispatch",
+      "file_offset": 6265660,
+      "original_hex": "0200001a",
+      "branch_symbol": "modern_action_held",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "Modern-only action dispatch",
+      "file_offset": 6265776,
+      "original_hex": "1b00001a",
+      "branch_symbol": "modern_reload_with_touch",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "Modern-only action dispatch",
+      "file_offset": 6265976,
+      "original_hex": "0600001a",
+      "branch_symbol": "modern_heal",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "Modern context action and prompt",
+      "file_offset": 3787872,
+      "original_hex": "00f020e3",
+      "branch_symbol": "modern_context_action",
+      "condition": "al",
+      "link": false
+    },
+    {
+      "name": "raw_control_type_set",
+      "file_offset": 4012476,
+      "original_hex": "011261e0",
+      "branch_symbol": "menu_type_set",
+      "condition": "al",
+      "link": false
+    },
+    {
+      "name": "modern_native_input_default",
+      "file_offset": 4014148,
+      "original_hex": "0530c0e5",
+      "branch_symbol": "menu_input_init",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "save_raw_control_type",
+      "file_offset": 3770532,
+      "original_hex": "3fec00eb",
+      "branch_symbol": "menu_type_get",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "menu_raw_control_type",
+      "file_offset": 3910876,
+      "original_hex": "316300eb",
+      "branch_symbol": "menu_type_get",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "save_modern_marker",
+      "file_offset": 4094568,
+      "original_hex": "78c3feeb",
+      "branch_symbol": "menu_save_write",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "load_modern_migration",
+      "file_offset": 4095224,
+      "original_hex": "b8c1feeb",
+      "branch_symbol": "menu_save_read",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "left_initial_menu_label",
+      "file_offset": 3883184,
+      "original_hex": "697800eb",
+      "branch_symbol": "menu_initial_label",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "right_initial_menu_label",
+      "file_offset": 3883204,
+      "original_hex": "647800eb",
+      "branch_symbol": "menu_initial_label",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "left_menu_value_and_label",
+      "file_offset": 3885148,
+      "original_hex": "7e7600eb",
+      "branch_symbol": "menu_left_value",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "right_menu_value_and_label",
+      "file_offset": 3885176,
+      "original_hex": "777600eb",
+      "branch_symbol": "menu_right_value",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "sensitivity_menu_help",
+      "file_offset": 3885256,
+      "original_hex": "637600eb",
+      "branch_symbol": "menu_row_help",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "modern_menu_default_reset_type_bits",
+      "file_offset": 3910504,
+      "original_hex": "0230a0e3",
+      "replacement_hex": "033ca0e3"
+    },
+    {
+      "name": "modern_menu_default_reset_speed_bits",
+      "file_offset": 3910512,
+      "original_hex": "0630c0e5",
+      "replacement_hex": "023083e3"
+    },
+    {
+      "name": "modern_menu_default_reset_both_bytes",
+      "file_offset": 3910516,
+      "original_hex": "0710c0e5",
+      "replacement_hex": "b630c0e1"
+    },
+    {
+      "name": "modern_menu_default_ctor_type_bits",
+      "file_offset": 3911128,
+      "original_hex": "0230a0e3",
+      "replacement_hex": "033ca0e3"
+    },
+    {
+      "name": "modern_menu_default_ctor_speed_bits",
+      "file_offset": 3911148,
+      "original_hex": "0630c0e5",
+      "replacement_hex": "023083e3"
+    },
+    {
+      "name": "modern_menu_default_ctor_both_bytes",
+      "file_offset": 3911152,
+      "original_hex": "0710c0e5",
+      "replacement_hex": "b630c0e1"
+    },
+    {
+      "name": "modern_menu_default_allocator_type_bits",
+      "file_offset": 6252792,
+      "original_hex": "0230a0e3",
+      "replacement_hex": "033ca0e3"
+    },
+    {
+      "name": "modern_menu_default_allocator_speed_bits",
+      "file_offset": 6252812,
+      "original_hex": "0630c0e5",
+      "replacement_hex": "023083e3"
+    },
+    {
+      "name": "modern_menu_default_allocator_both_bytes",
+      "file_offset": 6252816,
+      "original_hex": "0710c0e5",
+      "replacement_hex": "b630c0e1"
+    },
+    {
+      "name": "modern_detail_look_label",
+      "file_offset": 7434124,
+      "original_hex": "7c030000",
+      "replacement_hex": "6c050000"
+    },
+    {
+      "name": "modern_detail_move_aim_label",
+      "file_offset": 7434140,
+      "original_hex": "77030000",
+      "replacement_hex": "78030000"
+    },
+    {
+      "name": "modern_detail_look_input",
+      "file_offset": 7434156,
+      "original_hex": "0d010000",
+      "replacement_hex": "6d050000"
+    },
+    {
+      "name": "modern_detail_run_input",
+      "file_offset": 7434172,
+      "original_hex": "0e010000",
+      "replacement_hex": "0c010000"
+    },
+    {
+      "name": "modern_detail_fire_input",
+      "file_offset": 7434188,
+      "original_hex": "12010000",
+      "replacement_hex": "6e050000"
+    },
+    {
+      "name": "modern_detail_reload_input",
+      "file_offset": 7434204,
+      "original_hex": "13010000",
+      "replacement_hex": "6f050000"
+    },
+    {
+      "name": "modern_detail_move_aim_input",
+      "file_offset": 7434220,
+      "original_hex": "0f010000",
+      "replacement_hex": "70050000"
+    },
+    {
+      "name": "modern_scheme_change_next",
+      "file_offset": 3884128,
+      "original_hex": "c702c4e5",
+      "branch_symbol": "menu_scheme_change",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "modern_scheme_change_previous",
+      "file_offset": 3884220,
+      "original_hex": "c702c4e5",
+      "branch_symbol": "menu_scheme_change",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "modern_detail_run_input_initial",
+      "file_offset": 3885400,
+      "original_hex": "0e010000",
+      "replacement_hex": "0c010000"
+    },
+    {
+      "name": "menu_copy_in_parks_other_scheme_value",
+      "file_offset": 3910880,
+      "original_hex": "0700c4e5",
+      "branch_symbol": "menu_copy_type",
+      "condition": "al",
+      "link": true
+    },
+    {
+      "name": "modern_menu_default_reset_parked_value",
+      "file_offset": 3910520,
+      "original_hex": "0820c0e5",
+      "replacement_hex": "082080e5"
+    },
+    {
+      "name": "next weapon query raw scheme",
+      "file_offset": 6261588,
+      "original_hex": "0500d0e5",
+      "replacement_hex": "0700d0e5"
+    },
+    {
+      "name": "Modern-only D-down next weapon",
+      "file_offset": 6261616,
+      "original_hex": "0600001a",
+      "branch_symbol": "modern_weapon_next",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "previous weapon query raw scheme",
+      "file_offset": 6263348,
+      "original_hex": "0500d0e5",
+      "replacement_hex": "0700d0e5"
+    },
+    {
+      "name": "Modern-only D-up previous weapon",
+      "file_offset": 6263376,
+      "original_hex": "0600001a",
+      "branch_symbol": "modern_weapon_prev",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "taunt arm query raw scheme",
+      "file_offset": 6263468,
+      "original_hex": "0500d0e5",
+      "replacement_hex": "0700d0e5"
+    },
+    {
+      "name": "Modern-only D-left taunt arm",
+      "file_offset": 6263520,
+      "original_hex": "0200001a",
+      "branch_symbol": "modern_taunt_arm",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "taunt release query raw scheme",
+      "file_offset": 6263012,
+      "original_hex": "0500d0e5",
+      "replacement_hex": "0700d0e5"
+    },
+    {
+      "name": "Modern-only D-left taunt release",
+      "file_offset": 6263064,
+      "original_hex": "0200001a",
+      "branch_symbol": "modern_taunt_released",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "come-on query raw scheme",
+      "file_offset": 6261704,
+      "original_hex": "0520d0e5",
+      "replacement_hex": "0720d0e5"
+    },
+    {
+      "name": "Modern-only D-right come-on release",
+      "file_offset": 6261748,
+      "original_hex": "0d00001a",
+      "branch_symbol": "modern_comeon_released",
+      "condition": "eq",
+      "link": false
+    },
+    {
+      "name": "go chord query raw scheme",
+      "file_offset": 6263136,
+      "original_hex": "0520d0e5",
+      "replacement_hex": "0720d0e5"
+    },
+    {
+      "name": "Modern go chord returns zero",
+      "file_offset": 6263180,
+      "original_hex": "0d00001a",
+      "replacement_hex": "0d0000ea"
+    },
+    {
+      "name": "yes chord query raw scheme",
+      "file_offset": 6262836,
+      "original_hex": "0520d0e5",
+      "replacement_hex": "0720d0e5"
+    },
+    {
+      "name": "Modern yes chord returns zero",
+      "file_offset": 6262880,
+      "original_hex": "0d00001a",
+      "replacement_hex": "0d0000ea"
+    },
+    {
+      "name": "wait chord query raw scheme",
+      "file_offset": 6261864,
+      "original_hex": "0520d0e5",
+      "replacement_hex": "0720d0e5"
+    },
+    {
+      "name": "Modern wait chord returns zero",
+      "file_offset": 6261908,
+      "original_hex": "0d00001a",
+      "replacement_hex": "0d0000ea"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3a0",
+      "file_offset": 3928992,
+      "original_hex": "010080e2",
+      "replacement_hex": "b220c3e0"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3a4",
+      "file_offset": 3928996,
+      "original_hex": "b020c3e1",
+      "replacement_hex": "b250c3e0"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3a8",
+      "file_offset": 3929000,
+      "original_hex": "803081e0",
+      "replacement_hex": "b270c3e0"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3ac",
+      "file_offset": 3929004,
+      "original_hex": "0320e0e3",
+      "replacement_hex": "572ea0e3"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3b0",
+      "file_offset": 3929008,
+      "original_hex": "010080e2",
+      "replacement_hex": "012082e3"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3b4",
+      "file_offset": 3929012,
+      "original_hex": "b020c3e1",
+      "replacement_hex": "b220c3e0"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3b8",
+      "file_offset": 3929016,
+      "original_hex": "803081e0",
+      "replacement_hex": "b240c3e0"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3bc",
+      "file_offset": 3929020,
+      "original_hex": "1420e0e3",
+      "replacement_hex": "012082e2"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3c0",
+      "file_offset": 3929024,
+      "original_hex": "010080e2",
+      "replacement_hex": "b220c3e0"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3c4",
+      "file_offset": 3929028,
+      "original_hex": "b020c3e1",
+      "replacement_hex": "0320e0e3"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3c8",
+      "file_offset": 3929032,
+      "original_hex": "803081e0",
+      "replacement_hex": "b220c3e0"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3cc",
+      "file_offset": 3929036,
+      "original_hex": "010080e2",
+      "replacement_hex": "1420e0e3"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3d0",
+      "file_offset": 3929040,
+      "original_hex": "0920a0e3",
+      "replacement_hex": "b220c3e0"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3d4",
+      "file_offset": 3929044,
+      "original_hex": "800081e0",
+      "replacement_hex": "0920a0e3"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3d8",
+      "file_offset": 3929048,
+      "original_hex": "b020c3e1",
+      "replacement_hex": "b220c3e0"
+    },
+    {
+      "name": "staff roll credit tail 0x4bf3e0",
+      "file_offset": 3929056,
+      "original_hex": "b020c0e1",
+      "replacement_hex": "b020c3e1"
+    },
+    {
+      "name": "MODERN ZL/ZR merged as L/R before native edges",
+      "file_offset": 3620544,
+      "original_hex": "f4d6faeb",
+      "branch_symbol": "modern_trigger_buttons",
+      "condition": "al",
+      "link": true
+    }
+  ]
+}

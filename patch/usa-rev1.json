@@ -1,0 +1,13 @@
+{
+  "title_id": "0004000000035900",
+  "code_size": 8216576,
+  "code_sha256": "374f6878d5c032c9a40be8cd9d138aab4c47a5a70f5202c0e7afea8457fcea2b",
+  "text_base": 1048576,
+  "hook": {"guest_va": 5063648, "file_offset": 4015072, "original_hex": "060a94ed"},
+  "bss_end": {"file_offset": 72, "original_hex": "f4d99200", "replacement_hex": "40da9200"},
+  "cave": {"guest_va": 8461492, "file_offset": 7412916, "capacity": 844, "sha256": "c38ddce4c7d430b93408979c091f901ac3e5cbb112fdef114e87b683b09ef8ff"},
+  "resume_va": 5063652,
+  "state_va": 9624064,
+  "map_va": 335536128,
+  "service_helper_va": 8426772
+}

@@ -1,0 +1,5 @@
+# Only the optional boot picture (tools/build_warning_picture.py, tools/tex_tool.py)
+# and its tests need these. code.ips / code.bps / the release zip / MER_MSG_eng.gmd
+# use the Python 3.10+ standard library plus LLVM clang and ld.lld.
+numpy>=1.21
+Pillow>=9.1
