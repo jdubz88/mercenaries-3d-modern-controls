@@ -6,6 +6,11 @@ MODERN adds a fourth control type, **MODERN**, to the game's own control setting
 
 > **Test build.** So far MODERN has been played only in Azahar 2126.1.1 on an Intel Mac with an Xbox controller. Back up your save before you install it.
 
+- **I want to play:** see [Download](#download), then [docs/INSTALL.md](docs/INSTALL.md).
+- **I am an AI agent, or I want my AI agent to set this up:** use [AGENTS.md](AGENTS.md).
+
+Also by SteelTigerZero: [Modern Controls for *Metroid Prime Hunters*](https://github.com/jdubz88/metroid-prime-hunters-modern-controls) (Nintendo DS).
+
 ## Download
 
 1. Download `MODERN-Controls-<version>.zip` from this repository's [Releases](../../releases) page. It contains `exefs/code.bps` and `INSTALL.md`.

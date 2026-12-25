@@ -1,0 +1,8 @@
+# MODERN Controls for Resident Evil: The Mercenaries 3D
+
+> Dual-stick controls for Resident Evil: The Mercenaries 3D (Nintendo 3DS, USA Rev 1, title ID 0004000000035900) in the Azahar emulator, as a BPS code patch. Test build. No game files included.
+
+- [AGENTS.md](AGENTS.md): exact install steps, checks and rules for AI agents
+- [README.md](README.md): features, controls, known issues, building
+- [docs/INSTALL.md](docs/INSTALL.md): install steps for people
+- [docs/DESIGN.md](docs/DESIGN.md): how the patch works
