@@ -4,7 +4,7 @@
 
 **Created by Joshua Westad.** Published as SteelTigerZero.
 
-MODERN is a fourth control type in the game's own control settings, beside the stock Types A, B and C. It brings dual-stick play to *Resident Evil: The Mercenaries 3D* (Nintendo 3DS, USA version, Rev 1) in the Azahar emulator. It is meant for handhelds with two sticks, such as the AYN Thor, but it has not been tested on the Thor or on Android yet. So far it has been played only in Azahar 2126.1.1 on a Mac. It is a test build: see the [README](README.md) for the controls and the known issues.
+MODERN is a fourth control type in the game's own control settings, beside the stock Types A, B and C. It brings dual-stick play to *Resident Evil: The Mercenaries 3D* (Nintendo 3DS, USA version, Rev 1) in the Azahar emulator. It is meant for handhelds with two sticks, such as the AYN Thor. It has been tested in Azahar on the AYN Thor and on a Mac. It is a test build: see the [README](README.md) for the controls and the known issues.
 
 The ending staff roll credits the mod right after the Director's card: **Modern Controls Mod**, **Joshua Westad**. These two lines come from the optional menu text, which you build from your own game files; the controls-only download does not include them. The rest of the roll is unchanged.
 

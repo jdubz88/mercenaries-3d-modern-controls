@@ -184,17 +184,17 @@ Two builds from the same inputs have produced byte-identical patches. Output wit
 - The right-stick look and aim, first built as a Type C experiment, was reported to work very well. MODERN reads the stick with the same service code.
 - MODERN itself has been played over several sessions. After the ZL/ZR alias was added, the creator reported that the triggers and bumpers act the same, and then that the remaining trigger checks all seemed to work (menus and missions, overlapping presses, the menu text fitting, and Type C ignoring the alias). That was an overall report, not a record of each check.
 - The staff-roll credit layout and the boot picture were seen in game.
+- On the AYN Thor (Azahar for Android), with the release's BPS file and the full menu text installed, the creator reports it as tested.
 - These are overall reports, not a complete test of every action, weapon, transition or menu case.
 
 **Not yet checked:**
 
 - Detailed shot alignment and pitch limits.
 - Save persistence across restarts.
-- The release's BPS form, in Azahar.
 - The controls-only (stock text) menu.
 - Pause, reconnect and cutscene handoffs.
 - Performance.
-- Windows, Linux, Android, the AYN Thor, co-op and real 3DS hardware.
+- Windows, Linux, Android devices other than the AYN Thor, co-op and real 3DS hardware.
 
 ## Open issues
 

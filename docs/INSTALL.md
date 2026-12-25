@@ -78,7 +78,7 @@ Doing step 1 first means your save works normally in the unmodified game.
 - **Language:** tested only with the English system language.
 - **Multiplayer:** co-op and local multiplayer are untested.
 - **Real 3DS hardware:** not supported.
-- **Tested on:** the same code patch (as IPS, with the full menu text) in Azahar 2126.1.1 on macOS. This controls-only download, Windows, Linux, Android and the AYN Thor are untested so far.
+- **Tested on:** this patch in Azahar on the AYN Thor (Android), and the same code as an IPS file on macOS (Azahar 2126.1.1), both with the full menu text installed. The controls-only download without the menu text, Windows, Linux and other Android devices are untested so far.
 
 ## License
 

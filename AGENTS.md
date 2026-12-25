@@ -9,8 +9,8 @@ Read this if you are an AI agent installing, checking or changing this mod for a
 | What it is | A BPS code patch that adds a dual-stick control type, MODERN, to the game's own control settings |
 | Game | Resident Evil: The Mercenaries 3D, Nintendo 3DS, **USA, Rev 1** |
 | Title ID | `0004000000035900` |
-| Emulator | Azahar (played in 2126.1.1 on macOS) |
-| Status | Test build 0.9.0. Not yet played on Android, the AYN Thor, Windows or Linux. Say so to the user. |
+| Emulator | Azahar (tested on the AYN Thor with Android, and in 2126.1.1 on macOS) |
+| Status | Test build 0.9.0. Tested by its creator on the AYN Thor and on a Mac. Untested on Windows, Linux and other Android devices: tell the user if theirs is one of these. |
 | Release zip | `MODERN-Controls-0.9.0-test.zip`, SHA-256 `aa4150592e5cbc5e4110372995953b49d903d2295b7a72cf595dcb06baf274ab` |
 | Patch inside | `exefs/code.bps`, SHA-256 `a0ba3ca719802e736e725b887aa1225bb086e0800d68e26a2e94ab983bcf1c23` |
 

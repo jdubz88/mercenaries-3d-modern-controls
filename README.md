@@ -4,7 +4,7 @@ by SteelTigerZero
 
 MODERN adds a fourth control type, **MODERN**, to the game's own control settings, next to the stock Types A, B and C. It gives the Nintendo 3DS game dual-stick controls in the [Azahar](https://azahar-emu.org/) emulator: the left stick moves, the right stick looks and aims, and the triggers (or the bumpers) aim and fire. It is a patch for the **USA version, Rev 1** of the game, and it is meant for handhelds with two sticks, such as the AYN Thor. The mod contains no game files; you need your own copy of the game.
 
-> **Test build.** So far MODERN has been played only in Azahar 2126.1.1 on an Intel Mac with an Xbox controller. Back up your save before you install it.
+> **Test build.** MODERN has been tested by its creator in Azahar on the AYN Thor (Android) and on an Intel Mac with an Xbox controller. Back up your save before you install it.
 
 - **I want to play:** see [Download](#download), then [docs/INSTALL.md](docs/INSTALL.md).
 - **I am an AI agent, or I want my AI agent to set this up:** use [AGENTS.md](AGENTS.md).
@@ -48,7 +48,7 @@ Buttons are named by position, the way a 3DS or the AYN Thor lays them out. This
 
 ## Known issues
 
-- **Test build.** Menu fit, save persistence across restarts and every action still need wider play-testing. The patch was played as an IPS file with the full menu text installed. The release's BPS form has been checked by the build tools but not yet played.
+- **Test build.** Menu fit, save persistence across restarts and every action still need wider play-testing. It was played with the full menu text installed: as an IPS file on the Mac, and with the release's BPS file on the AYN Thor.
 - **Controls-only download:** the menu text looks wrong, as described under [Download](#download).
 - **Crash with some game copies.** Some copies of the game have a damaged Majini animation file. With such a copy, Azahar can stop (an *Unreachable code* / unknown GPU address error; the game reads address `0x980436B0`) when an affected Majini enemy dodges. The cause is in the game data, not in this mod. See [docs/INSTALL.md](docs/INSTALL.md#known-issues).
 - **USA Rev 1 only** (title ID `0004000000035900`). Other versions and regions are not supported.
@@ -57,7 +57,7 @@ Buttons are named by position, the way a 3DS or the AYN Thor lays them out. This
 - **Tutorials** show Type C button hints while MODERN is selected.
 - **Uninstalling:** in the unmodified game, a save last used with MODERN shows the hidden Type D. Switch to Type A, B or C and save before you uninstall (see [docs/INSTALL.md](docs/INSTALL.md#uninstall)).
 - **Co-op and local multiplayer** are untested.
-- **Windows, Linux, Android and the AYN Thor** are untested so far.
+- **Windows, Linux and Android devices other than the AYN Thor** are untested so far.
 - **Real 3DS hardware** is not supported.
 
 ## Build from source
